@@ -9,7 +9,6 @@ Applied Mathematician turned Junior ML/Data Science Engineer based in Mexico Cit
 ---
 
 ### 🚀 Featured Projects
-> Pin these repos on your profile.
 
 - **Stock Return Prediction with News Sentiment**: Predict next-day returns for NASDAQ tech stocks by combining OHLCV + technical indicators with headline sentiment (VADER) 
   Repo: [https://github.com/<you>/<repo> ](https://github.com/MauricioAguasFonseca/Machine-Learning-Project-for-Predicting-Stock-Prices)
